@@ -3,24 +3,42 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "dev": "next dev",
+    "build": "next build",
     "start": "next start",
     "lint": "biome check",
     "format": "biome format --write"
   },
   "dependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "@isograph/react": "^0.4.2",
+    "@pothos/core": "^4.9.1",
+    "@pothos/plugin-prisma": "^4.11.0",
+    "@pothos/plugin-relay": "^4.6.2",
+    "@prisma/client": "^6.15.0",
+    "@prisma/extension-accelerate": "^2.0.2",
+    "graphql": "^16.11.0",
+    "next": "15.5.4",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.4"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@biomejs/biome": "2.2.0",
+    "@isograph/babel-plugin": "^0.4.2",
+    "@isograph/compiler": "^0.4.2",
+    "@isograph/plugin-swc": "^0.4.2",
+    "@tailwindcss/postcss": "^4",
+    "@types/bun": "^1.2.22",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
+    "graphql-yoga": "5.15.2",
+    "prettier": "^3.6.2",
+    "prisma": "^6.15.0",
     "tailwindcss": "^4",
-    "@biomejs/biome": "2.2.0"
+    "typescript": "^5"
+  },
+  "prisma": {
+    "seed": "bun prisma/seed.ts"
   }
 }

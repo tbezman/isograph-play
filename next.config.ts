@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
+import config from './isograph.config.json' with { type: 'json' };
 
-const nextConfig: NextConfig = {
-  /* config options here */
+const nextConfig = {
+  reactStrictMode: false,
 };
 
 export default nextConfig;
